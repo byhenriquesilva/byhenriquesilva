@@ -20,7 +20,7 @@
 
 Sou um desenvolvedor apaixonado por tecnologia, jogos e organização. Gosto de criar ferramentas que facilitam o dia a dia e projetos que unem minhas paixões.
 
-- 🎮 **Fã de Minecraft** — criei o [Hub Mods Minecraft](https://hubmodsminecraft.vercel.app/) para organizar meus mods favoritos
+- 🎮 **Fã de Minecraft** — criei o [Hub Mods Minecraft](https://sitemodsminecraft.vercel.app/) para organizar meus mods favoritos
 - 💻 **Desenvolvedor** — focado em aplicações web modernas e performáticas
 - 📚 **Aprendiz contínuo** — sempre explorando novas tecnologias e boas práticas
 - 🎯 **Objetivo** — construir soluções úteis e bem elaboradas
@@ -61,7 +61,7 @@ Sou um desenvolvedor apaixonado por tecnologia, jogos e organização. Gosto de 
 
 | Projeto | Descrição | Tecnologias |
 |:---:|---|---|
-| 🎮 [**Hub Mods Minecraft**](https://hubmodsminecraft.vercel.app/) | Hub pessoal para organizar e baixar mods de Minecraft | React, TypeScript, Vite, Tailwind |
+| 🎮 [**Hub Mods Minecraft**](https://sitemodsminecraft.vercel.app/) | Hub pessoal para organizar e baixar mods de Minecraft | React, TypeScript, Vite, Tailwind |
 | ⚔️ [**Minecraft-Encantamentos**](https://github.com/byhenriquesilva/Minecraft-Encantamentos) | Lista interativa de encantamentos do Minecraft com filtros e informações detalhadas | Klotin |
 | 📚 [**from-mihon-to-anilist**](https://byhenriquesilva.github.io/from-mihon-to-anilist/) | Ferramenta para importar/exportar listas de mangá entre Mihon e AniList | Java Script |
 
